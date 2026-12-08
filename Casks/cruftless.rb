@@ -1,6 +1,6 @@
 cask "cruftless" do
-  version "1.6.0"
-  sha256 "4d2dff288cdc3792d93a43fcee84a832a5bb49cb7d8b3e346eebe71816834d6d"
+  version "1.6.1"
+  sha256 "4dcbe588304eecf6e2dac3afeea0d7a38a664bcf63dd44abe9bccc140af2940c"
 
   url "https://github.com/danmunoz/cruftless/releases/download/v#{version}/Cruftless-#{version}.dmg"
   name "Cruftless"
