@@ -1,6 +1,6 @@
 cask "cruftless" do
-  version "1.6.1"
-  sha256 "4dcbe588304eecf6e2dac3afeea0d7a38a664bcf63dd44abe9bccc140af2940c"
+  version "1.7.0"
+  sha256 "7af4481a702ce7019ae1ce526624d8a54a475e039a65a38a512e056228823bca"
 
   url "https://github.com/danmunoz/cruftless/releases/download/v#{version}/Cruftless-#{version}.dmg"
   name "Cruftless"
@@ -10,6 +10,7 @@ cask "cruftless" do
   depends_on macos: :tahoe
 
   app "Cruftless.app"
+  binary "#{appdir}/Cruftless.app/Contents/Helpers/cruftless"
 
   uninstall quit: "com.danmunoz.Cruftless"
 
