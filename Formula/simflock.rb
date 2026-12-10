@@ -9,15 +9,10 @@
 class Simflock < Formula
   desc "Shared pool of slim iOS simulators for coding agents"
   homepage "https://github.com/danmunoz/simflock"
-  url "https://github.com/danmunoz/simflock/archive/refs/tags/v0.1.0-dev.tar.gz"
-  sha256 "fc291c7c5fa74e68cc4fef9c5793078387ca97899a7d4fd36076477571ff2102"
+  url "https://github.com/danmunoz/simflock/archive/refs/tags/v0.1.0-rc.1.tar.gz"
+  sha256 "2850e380c5b1443952fe72f209d055179e7648d51ba73f06e2917bc013816cde"
   license "MIT"
   head "https://github.com/danmunoz/simflock.git", branch: "main"
-
-  bottle do
-    root_url "https://github.com/danmunoz/homebrew-tap/releases/download/simflock-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bd0f199bac73593750d9e6f6c2c96251910cb7f6b3a9af9e5fd93582c5d111b7"
-  end
 
   depends_on "go" => :build
   depends_on xcode: ["27.0", :build]
