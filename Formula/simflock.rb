@@ -14,6 +14,11 @@ class Simflock < Formula
   license "MIT"
   head "https://github.com/danmunoz/simflock.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/danmunoz/homebrew-tap/releases/download/simflock-0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bd0f199bac73593750d9e6f6c2c96251910cb7f6b3a9af9e5fd93582c5d111b7"
+  end
+
   depends_on "go" => :build
   depends_on xcode: ["27.0", :build]
   depends_on arch: :arm64
