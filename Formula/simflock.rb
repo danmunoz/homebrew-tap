@@ -9,15 +9,10 @@
 class Simflock < Formula
   desc "Shared pool of slim iOS simulators for coding agents"
   homepage "https://github.com/danmunoz/simflock"
-  url "https://github.com/danmunoz/simflock/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "230503a7434b5d19335127ccdd05b8b6cc1ffb43ffedf6589ff5ed9ba4f38199"
+  url "https://github.com/danmunoz/simflock/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "ea728a2b72370895b273f984d03b44c91cd832e80954f638e09f89e679966c5e"
   license "MIT"
   head "https://github.com/danmunoz/simflock.git", branch: "main"
-
-  bottle do
-    root_url "https://github.com/danmunoz/homebrew-tap/releases/download/simflock-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "99cdfdd20962b1e875db138127b1573eeea5eb4bcc2f9ee54c22e2f4f649bb39"
-  end
 
   depends_on "go" => :build
   depends_on xcode: ["27.0", :build]
@@ -50,15 +45,15 @@ class Simflock < Formula
 
   def caveats
     <<~EOS
-      Set simflock up for your coding agents (skill link, hooks, sandbox rule):
+      Finish the install by connecting simflock to your coding agents:
         simflock setup
+      It lists what it will change in Claude Code and Codex, and asks before writing.
+
       Check the install at any time:
         simflock doctor --human
 
-      Before `brew uninstall simflock`, run:
-        simflock uninstall
-      It deletes the simulators, settings entries and state simflock made.
-      `brew uninstall` alone leaves them behind.
+      To remove simflock, run `simflock uninstall` BEFORE `brew uninstall simflock`.
+      brew alone leaves its simulators, agent settings entries and state behind.
     EOS
   end
 
